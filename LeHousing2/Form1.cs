@@ -61,6 +61,9 @@ namespace LeHousing2
             openChildForm(new RulesForm());
         }
 
-
+        private void button3_Click(object sender, EventArgs e)
+        {
+            openChildForm(new AgreementsForm());
+        }
     }
 }
