@@ -15,8 +15,7 @@ namespace LeHousing2
             if(sidebarExpand)
             {
                 //if sidebar is expand, minimize
-                sidebar.Width -= 10;
-                menuButton.Width -= 10;
+                sidebar.Width -= 100;
                 if(sidebar.Width == sidebar.MinimumSize.Width)
                 {
                     sidebarExpand = false;
@@ -25,8 +24,7 @@ namespace LeHousing2
             }
             else
             {
-                sidebar.Width += 10;
-                menuButton.Width += 10;
+                sidebar.Width += 100;
                 if(sidebar.Width == sidebar.MaximumSize.Width)
                 {
                     sidebarExpand = true;
@@ -34,8 +32,7 @@ namespace LeHousing2
                 }
             }
         }
-
-        private void menuButton_Click_1(object sender, EventArgs e)
+        private void menuButton_Click(object sender, EventArgs e)
         {
             sidebarTimer.Start();
         }
